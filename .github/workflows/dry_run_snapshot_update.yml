@@ -81,7 +81,9 @@ jobs:
       run: ./gradlew build --stacktrace
 
     - name: Install Mesa Vulkan drivers
-      run: sudo apt-get install -y mesa-vulkan-drivers
+      run: |
+        sudo apt-get update
+        sudo apt-get install -y mesa-vulkan-drivers
 
     - name: Run client gametests
       timeout-minutes: 5
