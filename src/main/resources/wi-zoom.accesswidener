@@ -2,6 +2,7 @@ accessWidener	v1	official
 accessible	class	net/minecraft/client/gui/components/OptionsList$Entry
 accessible	method	net/minecraft/client/KeyboardHandler	keyPress	(JILnet/minecraft/client/input/KeyEvent;)V
 accessible	method	net/minecraft/client/MouseHandler	onScroll	(JDD)V
+accessible	field	com/mojang/blaze3d/platform/ScreenManager	monitors	Lit/unimi/dsi/fastutil/longs/Long2ObjectMap;
 accessible	field	net/minecraft/client/gui/screens/Screen	renderables	Ljava/util/List;
 accessible	field	net/minecraft/client/gui/screens/TitleScreen	fading	Z
 accessible	field	net/minecraft/client/gui/screens/options/controls/KeyBindsList$KeyEntry	changeButton	Lnet/minecraft/client/gui/components/Button;
