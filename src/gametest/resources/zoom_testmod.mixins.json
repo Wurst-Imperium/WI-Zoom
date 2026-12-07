@@ -3,7 +3,10 @@
   "package": "net.wimods.zoom.gametest.mixin",
   "compatibilityLevel": "JAVA_25",
   "mixins": [],
-  "client": [],
+  "client": [
+    "MouseHandlerMixin",
+    "WindowMixin"
+  ],
   "injectors": {
     "defaultRequire": 1
   },
