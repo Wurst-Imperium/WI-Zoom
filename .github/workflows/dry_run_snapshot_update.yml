@@ -48,7 +48,7 @@ jobs:
         build-scan-terms-of-use-url: "https://gradle.com/help/legal-terms-of-use"
         build-scan-terms-of-use-agree: "yes"
         cache-encryption-key: ${{ secrets.GRADLE_ENCRYPTION_KEY }}
-        cache-read-only: ${{ github.ref != 'refs/heads/master' && !startsWith(github.ref, 'refs/heads/1.') }}
+        cache-read-only: ${{ github.ref_type != 'branch' || contains(github.ref_name, '/') }}
 
     - name: Update version constants
       run: |
@@ -76,9 +76,7 @@ jobs:
       run: ./gradlew build --stacktrace
 
     - name: Install Mesa Vulkan drivers
-      run: |
-        sudo apt-get update
-        sudo apt-get install -y mesa-vulkan-drivers
+      uses: Wurst-Imperium/install-mesa-vulkan-drivers@v1
 
     - name: Run client gametests
       timeout-minutes: 5
